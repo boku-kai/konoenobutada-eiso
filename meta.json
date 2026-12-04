@@ -1,0 +1,118 @@
+{
+ "id": "w280",
+ "repo": "konoenobutada-eiso",
+ "repository": "https://github.com/boku-kai/konoenobutada-eiso",
+ "title": "近衛信尹 詠草",
+ "writer": "近衛信尹",
+ "script": "仮名",
+ "era": "安土桃山",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Konoe_Nobutada_-_Poems_-_Google_Art_Project.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Konoe_Nobutada_-_Poems_-_Google_Art_Project.jpg",
+   "width": 8300,
+   "height": 3404,
+   "license": "Public domain",
+   "artist": "Konoe Nobutada (1563 - 1614) Details on Google Art Project",
+   "credit": "DgGDba2eoBAttg at Google Cultural Institute maximum zoom level",
+   "description": "",
+   "date": "Azuchi-Momoyama period, 17th century"
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w280",
+   "title": "近衛信尹 詠草 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Konoe_Nobutada_-_Poems_-_Google_Art_Project.jpg",
+   "credit": "Wikimedia Commons 「Konoe Nobutada - Poems - Google Art Project.jpg」 Konoe Nobutada (1563 - 1614) Details on Google Art Project / Public domain",
+   "frames": [
+    {
+     "file": "books/cm-w280/images/001.jpg",
+     "thumb": "books/cm-w280/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 8300,
+     "height": 3404,
+     "rect": [
+      6918,
+      590,
+      1212,
+      2300
+     ]
+    },
+    {
+     "file": "books/cm-w280/images/001.jpg",
+     "thumb": "books/cm-w280/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 8300,
+     "height": 3404,
+     "rect": [
+      5581,
+      590,
+      1250,
+      2300
+     ]
+    },
+    {
+     "file": "books/cm-w280/images/001.jpg",
+     "thumb": "books/cm-w280/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 8300,
+     "height": 3404,
+     "rect": [
+      4204,
+      590,
+      1250,
+      2300
+     ]
+    },
+    {
+     "file": "books/cm-w280/images/001.jpg",
+     "thumb": "books/cm-w280/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 8300,
+     "height": 3404,
+     "rect": [
+      2832,
+      590,
+      1264,
+      2300
+     ]
+    },
+    {
+     "file": "books/cm-w280/images/001.jpg",
+     "thumb": "books/cm-w280/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 8300,
+     "height": 3404,
+     "rect": [
+      1464,
+      590,
+      1256,
+      2300
+     ]
+    },
+    {
+     "file": "books/cm-w280/images/001.jpg",
+     "thumb": "books/cm-w280/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 8300,
+     "height": 3404,
+     "rect": [
+      168,
+      590,
+      1214,
+      2300
+     ]
+    }
+   ]
+  }
+ ]
+}
